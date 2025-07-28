@@ -8,7 +8,7 @@
 
 New to this project? Start here:
 
-- [Installation](Installation.md)
+- [[Installation Guide]]
 
 ---
 

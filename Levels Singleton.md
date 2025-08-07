@@ -154,4 +154,4 @@ This method is a stub and currently not implemented.
 Levels.load_level_in_background()  # Will assert with "Not implemented yet"
 ```
 
-*This Page of the D's Level was partly written by ChatGPT*
+*This Page of the D's Levels Wiki was partly written by ChatGPT*

@@ -27,6 +27,7 @@ In-depth guides and technical details:
 
 ### Guides
 - [[2D Minimal Tutorial]]
+- [[Changing Levels]]
 
 
 ## 🧩 Features

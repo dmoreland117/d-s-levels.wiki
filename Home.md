@@ -8,13 +8,14 @@
 New to this project? Start here:
 
 - [[Installation Guide]]
+- [[2D Minimal Tutorial]]
 
 
 ## 📚 Documentation
 
 In-depth guides and technical details:
 
-- [[2D Tutorial]]
+- [[2D Minimal Tutorial]]
 
 
 ## 🧩 Features

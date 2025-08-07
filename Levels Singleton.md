@@ -12,7 +12,7 @@ Key features include:
 
 > **Note:** To function properly, a `LevelContainer2D` or `LevelContainer3D` node must be present Somewhere in your Game to act as the container for levels and UI elements such as loading screens and transitions.
 
-This class is designed to simplify common level management tasks and provide a clean API for game flow control.
+---
 
 # 🔧 Methods
 

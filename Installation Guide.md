@@ -5,7 +5,6 @@ This guide explains how to install the `D's Levels` plugin into the Godot Editor
 > ✅ This plugin is compatible with **Godot 4.4**  
 > 📁 The plugin folder must be placed inside your project's `addons/` directory.
 
----
 
 ## 📦 Manual Installation
 

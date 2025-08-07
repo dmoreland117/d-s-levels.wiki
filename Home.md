@@ -8,7 +8,7 @@
 New to this project? Start here:
 
 - [[Installation Guide]]
-- [2D Minimal Project](2D Minimal Tutorial)
+- [[2D Minimal Tutorial]]
 
 
 ## 📚 Documentation

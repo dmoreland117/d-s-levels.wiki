@@ -15,6 +15,10 @@ New to this project? Start here:
 
 In-depth guides and technical details:
 
+### Classes
+- [[Levels Singleton]]
+
+### Guides
 - [[2D Minimal Tutorial]]
 
 

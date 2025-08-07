@@ -28,6 +28,7 @@ In-depth guides and technical details:
 ### Guides
 - [[2D Minimal Tutorial]]
 - [[Changing Levels]]
+- [[Using the Level Manager UI]]
 
 
 ## 🧩 Features

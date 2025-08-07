@@ -1,3 +1,7 @@
+<div style="text-align: center;">
+  <img src="images/example_level_screenshot.png" alt="Description" style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); max-width: 100%;">
+</div>
+
 # 📘 Welcome to the D's Levels Wiki
 
 > A lightweight _Level Manager_ for the Godot Game Engine.

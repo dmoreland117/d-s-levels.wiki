@@ -37,7 +37,7 @@ Unloads any current levels and changes to the provided `LevelData` at the given 
 ### 💡 Example
 
 ```gdscript
-var level_data = Levels.get_level_storage().get_data_by_label("lvl2")
+var level_data:LevelData = LevelDataStorage.get_data_by_label("lvl2")
 Levels.change_to_level(level_data, "start_point", {"score": 500})
 ```
 

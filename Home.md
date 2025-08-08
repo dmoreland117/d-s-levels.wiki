@@ -24,6 +24,7 @@ In-depth guides and technical details:
 
 ### Classes
 - [[Levels Singleton]]
+- [[LevelDataStorage Singleton]]
 
 ### Guides
 - [[2D Minimal Tutorial]]
